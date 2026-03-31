@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+Submitted by: Duban Correa
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Veni Vici! is a cat discovery application that allows users to explore various cat breeds from around the world. By leveraging The Cat API, users can fetch random feline friends while maintaining a "Ban List" to filter out specific breeds, origins, or attributes they no longer wish to see.
 
-## Available Scripts
+Time spent: 4 hours spent in total
 
-In the project directory, you can run:
+Required Features
+The following required functionality is completed:
 
-### `npm start`
+[x] API Fetch Button: Application features a button that creates a new API fetch request on click and displays at least three attributes and an image obtained from the returned JSON data.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+[x] Consistent Attributes: The type of attribute displayed for each image is consistent across API calls (Breed, Origin, Weight, and Life Span).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+[x] Single Item Display: Only one item/data from the API call response is viewable at a time.
 
-### `npm test`
+[x] Image Per Call: At least one image is displayed per API call that matches the displayed attributes.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+[x] Randomness: API call response results appear random to the user.
 
-### `npm run build`
+[x] Clickable Attributes: At least one attribute for each API result is clickable to be added to a ban list.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+[x] Ban List Management: Clicking on a clickable attribute adds it to the ban list; clicking an item in the ban list removes it.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+[x] Functional Filtering: Attributes on the ban list prevent further images/API results with that attribute from being displayed.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The following stretch features are implemented:
 
-### `npm run eject`
+[x] Multiple Clickable Attributes: Multiple types of attributes (Breed, Origin, etc.) are clickable and can be added to the ban list.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+[x] Session History: Users can see a stored history of their previously displayed results from the current session in a dedicated side panel.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Video Walkthrough
+Here's a walkthrough of implemented required features:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+<img src='full_demo.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+GIF created with ScreenToGif (Windows)
 
-## Learn More
+Notes
+The most significant challenge in this project was implementing the recursive filtering logic for the ban list. Since the API returns a random result, I had to ensure that if a "banned" cat was fetched, the application would automatically trigger a new fetch request without user intervention until a valid, non-banned result was found. Additionally, managing the state for the history side panel while maintaining a clean, responsive "Dark Mode" UI required careful CSS grid and flexbox planning.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+License
+Copyright 2026 Duban Correa
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.

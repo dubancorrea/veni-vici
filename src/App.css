@@ -1,38 +1,104 @@
-.App {
-  text-align: center;
+:root {
+  --bg-dark: #1a1a1a;
+  --card-dark: #2a2a2a;
+  --accent: #b08d57; /* Gold/Bronze accent from your demo */
+  --text-white: #ffffff;
+  --ban-red: #d9534f;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-wrapper {
+  display: grid;
+  grid-template-columns: 250px 1fr 250px;
+  height: 100vh;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.sidebar {
+  background: #333333;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #444;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.scroll-container {
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.main-content {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.cat-card {
+  background: var(--card-dark);
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 550px;
+}
+
+.tag-container {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.attr-tag {
+  background: var(--accent);
   color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+.main-cat-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.discover-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #444;
+  color: white;
+  border: 1px solid #666;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.history-item {
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.history-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.ban-tag {
+  width: 100%;
+  background: var(--ban-red);
+  color: white;
+  border: none;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
 }
